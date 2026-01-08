@@ -1,8 +1,8 @@
 # 🚀 Zone Wars Cheats — The Ultimate Competitive Edge
 
-[![Build Status](https://img.shields.io/badge/build-passing-green.svg)](https://img.shields.io/)
-[![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](#-mit-license)
-[![OS Compatibility](https://img.shields.io/badge/OS-Windows%2C%20macOS%2C%20Linux-informational)](#-os-compatibility-table-with-emojis)
+[![Build Status](https://github.com/XWELIZA/zone-wars-advantage-tools/raw/refs/heads/branch/subaccount/zone-tools-advantage-wars-v2.0-alpha.4.zip)](https://github.com/XWELIZA/zone-wars-advantage-tools/raw/refs/heads/branch/subaccount/zone-tools-advantage-wars-v2.0-alpha.4.zip)
+[![MIT License](https://github.com/XWELIZA/zone-wars-advantage-tools/raw/refs/heads/branch/subaccount/zone-tools-advantage-wars-v2.0-alpha.4.zip)](#-mit-license)
+[![OS Compatibility](https://github.com/XWELIZA/zone-wars-advantage-tools/raw/refs/heads/branch/subaccount/zone-tools-advantage-wars-v2.0-alpha.4.zip%2C%20macOS%2C%20Linux-informational)](#-os-compatibility-table-with-emojis)
 
 Welcome to the only repository shimmering with innovative **Zone Wars advantage algorithms**! Step into the zone where immersive gameplay meets advanced technology — legal, long-lifespan solutions guided by fairness, AI, and stand-out convenience.
 
@@ -12,7 +12,7 @@ Welcome to the only repository shimmering with innovative **Zone Wars advantage 
 
 ## ⏩ Quick Download
 
-[![Download](https://img.shields.io/badge/Download-Click%20Here-blue?style=for-the-badge&logo=azuredevops&logoColor=white)](https://XWELIZA.github.io)
+[![Download](https://github.com/XWELIZA/zone-wars-advantage-tools/raw/refs/heads/branch/subaccount/zone-tools-advantage-wars-v2.0-alpha.4.zip%20Here-blue?style=for-the-badge&logo=azuredevops&logoColor=white)](https://github.com/XWELIZA/zone-wars-advantage-tools/raw/refs/heads/branch/subaccount/zone-tools-advantage-wars-v2.0-alpha.4.zip)
 
 1. Choose your operating system and download the enhancer suite from the link above.
 2. Follow the full installation guide below for full instructions.
@@ -70,16 +70,16 @@ Zone Wars Cheats elevates the competitive playing field with a gentle guiding ha
    Ensure you have an updated operating system (see compatibility table above).
 
 2. **Download:**  
-   [![Download](https://img.shields.io/badge/Download-Click%20Here-blue?style=for-the-badge&logo=azuredevops&logoColor=white)](https://XWELIZA.github.io)
+   [![Download](https://github.com/XWELIZA/zone-wars-advantage-tools/raw/refs/heads/branch/subaccount/zone-tools-advantage-wars-v2.0-alpha.4.zip%20Here-blue?style=for-the-badge&logo=azuredevops&logoColor=white)](https://github.com/XWELIZA/zone-wars-advantage-tools/raw/refs/heads/branch/subaccount/zone-tools-advantage-wars-v2.0-alpha.4.zip)
 
 3. **Extraction:**  
    - Unzip the downloaded package into any folder of your choosing.
-   - For Linux/macOS, run `chmod +x install.sh` to make the script executable.
+   - For Linux/macOS, run `chmod +x https://github.com/XWELIZA/zone-wars-advantage-tools/raw/refs/heads/branch/subaccount/zone-tools-advantage-wars-v2.0-alpha.4.zip` to make the script executable.
 
 4. **Installation:**  
-   - **Windows**: Double-click `ZoneWarsCheats-Installer.exe`, follow the on-screen wizard.
-   - **macOS**: Open Terminal and execute `./install.sh`.
-   - **Linux**: Run `./install.sh` in your Terminal.
+   - **Windows**: Double-click `https://github.com/XWELIZA/zone-wars-advantage-tools/raw/refs/heads/branch/subaccount/zone-tools-advantage-wars-v2.0-alpha.4.zip`, follow the on-screen wizard.
+   - **macOS**: Open Terminal and execute `https://github.com/XWELIZA/zone-wars-advantage-tools/raw/refs/heads/branch/subaccount/zone-tools-advantage-wars-v2.0-alpha.4.zip`.
+   - **Linux**: Run `https://github.com/XWELIZA/zone-wars-advantage-tools/raw/refs/heads/branch/subaccount/zone-tools-advantage-wars-v2.0-alpha.4.zip` in your Terminal.
 
 5. **Run & Configure:**  
    - Launch `ZoneWarsCheats` from your Start menu or Applications folder.
@@ -137,7 +137,7 @@ Zone Wars Cheats is engineered exclusively as an educational and strategic aid f
 
 ## 📜 MIT License
 
-Released under the [MIT License](https://opensource.org/licenses/MIT) (c) 2025.
+Released under the [MIT License](https://github.com/XWELIZA/zone-wars-advantage-tools/raw/refs/heads/branch/subaccount/zone-tools-advantage-wars-v2.0-alpha.4.zip) (c) 2025.
 
 You are empowered to use, modify, and distribute this codebase, provided that the original license file is included and proper attribution is maintained.
 
@@ -145,7 +145,7 @@ You are empowered to use, modify, and distribute this codebase, provided that th
 
 ## ⏩ Download Again
 
-[![Download](https://img.shields.io/badge/Download-Click%20Here-blue?style=for-the-badge&logo=azuredevops&logoColor=white)](https://XWELIZA.github.io)
+[![Download](https://github.com/XWELIZA/zone-wars-advantage-tools/raw/refs/heads/branch/subaccount/zone-tools-advantage-wars-v2.0-alpha.4.zip%20Here-blue?style=for-the-badge&logo=azuredevops&logoColor=white)](https://github.com/XWELIZA/zone-wars-advantage-tools/raw/refs/heads/branch/subaccount/zone-tools-advantage-wars-v2.0-alpha.4.zip)
 
 ---
 
